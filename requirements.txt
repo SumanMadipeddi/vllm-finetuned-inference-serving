@@ -1,0 +1,37 @@
+# Core ML Libraries
+# Note: For CUDA 12.1 support, install PyTorch first with:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+transformers>=4.36.0
+accelerate>=0.25.0
+datasets>=2.14.0
+
+# Quantization & Fine-tuning
+bitsandbytes>=0.41.0
+peft>=0.7.0
+trl>=0.7.0,<0.9.0
+xformers<0.0.27
+
+# Model Serving
+vllm>=0.3.0
+
+# HuggingFace Integration
+huggingface_hub>=0.19.0
+
+# Utilities
+python-dotenv>=1.0.0
+numpy>=1.24.0
+
+# Jupyter Support (optional)
+jupyter>=1.0.0
+ipykernel>=6.25.0
+ipywidgets>=8.1.0
+
+# API Client
+openai>=1.0.0
+
+# Unsloth (install separately via git)
+# pip install "unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git"
+

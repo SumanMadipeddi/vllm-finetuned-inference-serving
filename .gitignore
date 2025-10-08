@@ -1,0 +1,7 @@
+.env
+venv/
+
+*.jsonl
+
+main.py
+__pycache__/
